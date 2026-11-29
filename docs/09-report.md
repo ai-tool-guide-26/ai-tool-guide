@@ -91,6 +91,9 @@
      - 「AI detection」→ 誤検知と最終判断は人がする、という見解
 - 状態：graduated access 制限中（継続利用で解除）
 - 数値：投稿**16件**／**フォロー中9人**／**フォロワー4人**（2026-11-28 時点。フォロワー増はユーザー主導のフォローバック）
+- **2026-11-29 定時投稿（automation）**：ElevenLabs vs Murf の紹介投稿（`#AIツール #音声AI`）＋自リプライに `articles/voice-ai-comparison.html`
+  - ⚠️ **最初に @zapirako（別アカウント）で誤投稿してしまい、@ai_tool_guide26 で投稿し直した**。誤投稿はユーザー判断で削除待ち（現在は @ai_tool_guide26 でログイン中のため削除不可）
+  - 投稿数 16 → 18件（誤投稿1件＋正しい投稿1件）
 - 2026-11-28 定時投稿（automation）：
   - ConoHa AI Canvasの紹介（月1,100円〜／WebUI無料10〜100時間／生成枚数上限なし／6.6円/分の注意）＋ `#AIツール #画像生成`
   - 自リプライに `articles/conoha-ai-canvas.html` のURLを配置
